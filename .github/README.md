@@ -75,3 +75,8 @@ These links identify the implementation, operating instructions or related proje
 See the root [LICENSE](../LICENSE) for terms and attribution. Third-party materials retain their own terms.
 
 This is the public introduction. Linked project documents remain authoritative for operation, constraints and maintenance. Presentation updated: 2026-09-22.
+
+<!-- storage-location -->
+---
+
+Storage: materials for this project that are not code (data, documents, large files), if any, are kept in the owner's Google Drive at `归档/ai-lab/academic-research-plotting/`.
